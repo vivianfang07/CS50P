@@ -1,9 +1,13 @@
 # Insurance Actuarial Analysis System
 
 **Author:** Vivian
+
 **GitHub Username:** vivianfang07
+
 **edX Username:** vivianf3
+
 **City and Country:** Waterloo, Canada
+
 **Recording Date:** 2026-12-22
 
 ## Description
