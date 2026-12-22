@@ -1,0 +1,4 @@
+policy_name,probability,claim_amount,loading
+Basic Auto,0.10,5000,0.30
+Home Insurance,0.05,20000,0.25
+Life Insurance,0.02,100000,0.40
