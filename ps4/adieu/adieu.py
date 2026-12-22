@@ -5,9 +5,10 @@ names = []
 
 while True:
     try:
-        name = input("")
+        name = input("Name: ")
         names.append(name)
     except EOFError:
+        print()
         break
 
 print("Adieu, adieu, to " + p.join(names))
